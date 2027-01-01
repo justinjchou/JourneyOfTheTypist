@@ -8,7 +8,7 @@ All code is written using [Neovim](https://neovim.io/) and [Simple DirectMedia L
 All artwork is handdrawn using [Krita](https://krita.org/)
 
 ## Audio
-All the audio is made using [Ardour](https://ardour.org/)
+SFX and Music by [Austin Eamnarangkool](https://www.austineamnarangkool.com/)
 
 # License
 [https://www.gnu.org/licenses/gpl-3.0.en.html](https://www.gnu.org/licenses/gpl-3.0.en.html)
