@@ -1,3 +1,0 @@
-/home/justinc/Desktop/JourneyOfTheTypist/build/CMakeFiles/JourneyOfTheTypist.dir
-/home/justinc/Desktop/JourneyOfTheTypist/build/CMakeFiles/edit_cache.dir
-/home/justinc/Desktop/JourneyOfTheTypist/build/CMakeFiles/rebuild_cache.dir

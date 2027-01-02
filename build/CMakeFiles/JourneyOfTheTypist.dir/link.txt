@@ -1,1 +1,0 @@
-/usr/bin/cc -Wl,--dependency-file=CMakeFiles/JourneyOfTheTypist.dir/link.d CMakeFiles/JourneyOfTheTypist.dir/src/main.c.o CMakeFiles/JourneyOfTheTypist.dir/src/editbox.c.o -o JourneyOfTheTypist  /usr/lib64/libSDL3_ttf.so.0.2.2 /usr/lib64/libSDL3.so.0.4.20
