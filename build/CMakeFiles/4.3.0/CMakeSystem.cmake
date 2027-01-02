@@ -1,13 +1,13 @@
-set(CMAKE_HOST_SYSTEM "Linux-6.18.66-202.lts.nobara.fc44.x86_64")
+set(CMAKE_HOST_SYSTEM "Linux-6.18.71-201.lts.nobara.fc44.x86_64")
 set(CMAKE_HOST_SYSTEM_NAME "Linux")
-set(CMAKE_HOST_SYSTEM_VERSION "6.18.66-202.lts.nobara.fc44.x86_64")
+set(CMAKE_HOST_SYSTEM_VERSION "6.18.71-201.lts.nobara.fc44.x86_64")
 set(CMAKE_HOST_SYSTEM_PROCESSOR "x86_64")
 
 
 
-set(CMAKE_SYSTEM "Linux-6.18.66-202.lts.nobara.fc44.x86_64")
+set(CMAKE_SYSTEM "Linux-6.18.71-201.lts.nobara.fc44.x86_64")
 set(CMAKE_SYSTEM_NAME "Linux")
-set(CMAKE_SYSTEM_VERSION "6.18.66-202.lts.nobara.fc44.x86_64")
+set(CMAKE_SYSTEM_VERSION "6.18.71-201.lts.nobara.fc44.x86_64")
 set(CMAKE_SYSTEM_PROCESSOR "x86_64")
 
 set(CMAKE_CROSSCOMPILING "FALSE")

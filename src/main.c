@@ -49,13 +49,15 @@ SDL_AppResult SDL_AppInit(void **appstate, int argc, char *argv[])
         SDL_Log("Couldn't load %g pt font from %s: ", 44.0f, SDL_GetError());
     }
 
-    /*
     engine = TTF_CreateSurfaceTextEngine();
     if (!engine) {
         SDL_Log("Couldn't create surface text engine: %s", SDL_GetError());
     }
-    */
-    
+
+    char text[128] = "Testing the Create Text";
+    TTF_Text *test_text = TTF_CreateText(engine, font, text, strlen(text));
+    TTF_SetTextColor(test_text, 255, 255, 255, 255);
+
     if (!EditBox_Create(window, renderer, engine, font, &rect)) {
         SDL_Log("Couldn't create EditBox: %s", SDL_GetError());
     }
@@ -82,6 +84,9 @@ SDL_AppResult SDL_AppIterate(void *appstate)
     SDL_RenderClear(renderer);
     /* put the newly-cleared rendering on the screen. */
     SDL_RenderPresent(renderer);
+
+    SDL_FlushRenderer(renderer);
+    TTF_DrawSurfaceText(test_text))
 
     // EditBox_Draw(edit);
 
