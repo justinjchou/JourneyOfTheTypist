@@ -39,12 +39,28 @@ SDL_AppResult SDL_AppInit(void **appstate, int argc, char *argv[])
         SDL_Log("Couldn't initialize TTF %s", SDL_GetError());
     }
 
+    // SDL_Log("Working Directory: %s", SDL_GetCurrentDirectory());
+    // SDL_Log("Base path: %s", SDL_GetBasePath());
+    const char *font_base = SDL_GetBasePath();
+    char font_path[128] = "";
+    SDL_snprintf(font_path, sizeof(font_path), "%s../assets/fonts/NotoSans-Regular.ttf", font_base);
+    font = TTF_OpenFont(font_path, 44.0f);
+    if (font == NULL) {
+        SDL_Log("Couldn't load %g pt font from %s: ", 44.0f, SDL_GetError());
+    }
 
-    SDL_SetRenderLogicalPresentation(renderer, WINDOW_WIDTH, WINDOW_HEIGHT, SDL_LOGICAL_PRESENTATION_LETTERBOX);
+    /*
+    engine = TTF_CreateSurfaceTextEngine();
+    if (!engine) {
+        SDL_Log("Couldn't create surface text engine: %s", SDL_GetError());
+    }
+    */
     
     if (!EditBox_Create(window, renderer, engine, font, &rect)) {
         SDL_Log("Couldn't create EditBox: %s", SDL_GetError());
     }
+
+    SDL_SetRenderLogicalPresentation(renderer, WINDOW_WIDTH, WINDOW_HEIGHT, SDL_LOGICAL_PRESENTATION_LETTERBOX);
 
     return SDL_APP_CONTINUE;  /* carry on with the program! */
 }
