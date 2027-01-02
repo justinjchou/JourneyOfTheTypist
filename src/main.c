@@ -10,14 +10,16 @@ static SDL_Renderer *renderer = NULL;
 
 static const int WIDTH = 1280;
 static const int HEIGHT = 960;
+static const int BOX_WIDTH = WIDTH / 4;
+static const int BOX_HEIGHT = HEIGHT / 6;
 TTF_TextEngine *engine;
 TTF_Font *font;
 TTF_Text *test_text;
 SDL_FRect rect = {
-    WIDTH / 2.f,
-    HEIGHT / 2.f,
-    WIDTH / 4.f,
-    HEIGHT / 4.f 
+    (WIDTH / 2.f) - (BOX_WIDTH / 2.f),
+    (HEIGHT / 2.f) + (BOX_HEIGHT * 1.5f),
+    BOX_WIDTH,
+    BOX_HEIGHT
 };
 
 EditBox *edit;
@@ -50,6 +52,7 @@ SDL_AppResult SDL_AppInit(void **appstate, int argc, char *argv[])
     if (font == NULL) {
         SDL_Log("Couldn't load %g pt font from %s: ", 44.0f, SDL_GetError());
     }
+    TTF_SetFontWrapAlignment(font, TTF_HORIZONTAL_ALIGN_CENTER);
 
     engine = TTF_CreateRendererTextEngine(renderer);
     if (!engine) {
