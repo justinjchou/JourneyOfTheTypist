@@ -145,7 +145,7 @@ static void DrawCompositionCursor(EditBox *edit)
             rect.y += edit->rect.y;
             rect.w = 1.0f;
 
-            SDL_SetRenderDrawColor(renderer, 0, 0, 0, 0xFF);
+            SDL_SetRenderDrawColor(renderer, 0xFF, 0xFF, 0xFF, 0xFF);
             SDL_RenderFillRect(renderer, &rect);
         }
     }
@@ -263,9 +263,9 @@ static void DrawCandidates(EditBox *edit)
     }
 
     /* Draw the candidate background */
-    SDL_SetRenderDrawColor(renderer, 0xAA, 0xAA, 0xAA, 0xFF);
+    SDL_SetRenderDrawColor(renderer, 0xFF, 0xFF, 0xFF, 0xFF);
     SDL_RenderFillRect(renderer, &candidates_rect);
-    SDL_SetRenderDrawColor(renderer, 0x00, 0x00, 0x00, 0xFF);
+    SDL_SetRenderDrawColor(renderer, 0xFF, 0xFF, 0xFF, 0xFF);
     SDL_RenderRect(renderer, &candidates_rect);
 
     /* Draw the candidates */
@@ -321,7 +321,7 @@ static void DrawCursor(EditBox *edit)
     }
 
     SDL_Renderer *renderer = edit->renderer;
-    SDL_SetRenderDrawColor(renderer, 0, 0, 0, 0xFF);
+    SDL_SetRenderDrawColor(renderer, 0xFF, 0xFF, 0xFF, 0xFF);
     SDL_RenderFillRect(renderer, &edit->cursor_rect);
 }
 
